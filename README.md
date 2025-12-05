@@ -2,6 +2,8 @@
 
 This is the backend API for CourseMaster, a full-featured EdTech platform built with Node.js, Express, and MongoDB.
 
+Live Demo: https://backend-ecru-three-41.vercel.app/
+
 ## Features
 
 - User authentication (students and admins)
